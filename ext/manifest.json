@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "ownbrowser 릴레이",
+  "version": "0.1.9",
+  "description": "자체 조종기(ownbrowser) 로컬 MCP 서버(127.0.0.1:9520)에 이 브라우저를 연결한다. 외부 서버로 아무것도 보내지 않는다.",
+  "minimum_chrome_version": "116",
+  "background": { "service_worker": "background.js" },
+  "permissions": ["debugger", "tabs", "scripting", "downloads", "history", "bookmarks", "storage", "alarms", "contentSettings", "identity", "identity.email"],
+  "host_permissions": ["<all_urls>"],
+  "options_page": "options.html",
+  "action": { "default_title": "ownbrowser 릴레이", "default_popup": "options.html" }
+}

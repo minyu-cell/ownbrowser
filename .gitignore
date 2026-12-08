@@ -1,0 +1,10 @@
+node_modules/
+data/
+logs/
+.DS_Store
+*.log
+.env
+mcp/.tmp/
+mcp/consent.json
+rec/obrec
+.mock_keychain
